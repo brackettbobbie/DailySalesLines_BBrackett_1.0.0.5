@@ -1,0 +1,25 @@
+{
+  "id": "a45810c5-2de0-445b-81ad-0acf768c3c3e",
+  "name": "DailySalesLines",
+  "publisher": "BBrackett",
+  "version": "1.0.0.5",
+  "runtime": "13.0",
+  "target": "Cloud",
+  "application": "24.0.0.0",
+  "platform": "24.0.0.0",
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true,
+    "applyToDevExtension": false
+  },
+  "features": [
+    "NoImplicitWith"
+  ],
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ]
+}
